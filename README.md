@@ -21,14 +21,4 @@ Our project aims to transform this process by developing an AI driven system tha
 4. Install requiremnts.txt
 5. To run, navigate into the Code folder and use 'python3 app.py'
 
-#### Models
-https://drive.google.com/file/d/1xTNV-QHdEwM4LW3CB4B9Vcs7oFBFlpQg/view?usp=drive_link
 
-#### Data
-https://drive.google.com/drive/folders/1j9qLL9KeW-_q8fKRDEqNttgFOhzTyVJu?usp=drive_link
-
-#### Demo recording
-https://drive.google.com/drive/folders/1EiB44XanaHX8Gn6d59sEHMw8txuE7Ot6?usp=drive_link
-
-#### Slide deck link
-https://docs.google.com/presentation/d/1sgsB241k6IBLU9-wumk4yRr8FjnPfLaL/edit?usp=sharing&ouid=103883618335316724098&rtpof=true&sd=true
